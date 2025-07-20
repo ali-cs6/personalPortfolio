@@ -1,6 +1,8 @@
-import React from 'react'
-import SingleBottomExperince from './SingleBottomExperince.jsx';
+import React from "react";
+import SingleBottomExperince from "./SingleBottomExperince.jsx";
 import { FaLongArrowAltRight } from "react-icons/fa";
+import { motion } from "framer-motion";
+import { fadesIn } from "../../framerMotion/variants.js";
 
 const experiences = [
   {
@@ -42,17 +44,19 @@ function AllBottomExperiences() {
       {experiences.map((experience, index) => {
         return (
           <>
-            <SingleBottomExperince key={index} experience={experience}/>
+            <SingleBottomExperince key={index} experience={experience} />
             {index < 2 ? (
               <div className="flex items-center justify-center">
                 <FaLongArrowAltRight className="text-6xl text-orange hidden lg:block" />
               </div>
-            ) : ("")}
+            ) : (
+              ""
+            )}
           </>
-        )
+        );
       })}
     </div>
-  )
+  );
 }
 
-export default AllBottomExperiences
+export default AllBottomExperiences;

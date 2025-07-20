@@ -1,5 +1,7 @@
 import React from 'react';
 import SingleProject from './SingleProject';
+import {motion} from 'framer-motion';
+import {fadesIn} from '../../framerMotion/variants.js';
 
 const projects = [
   {
@@ -36,9 +38,20 @@ function AllProjects() {
   return (
     <div>
       <div div className='flex flex-col mx-auto max-w-[1200px]'>
-        {projects.map((project, index) => (
-          <SingleProject key={index} project={project} />
-        ))}
+        {projects.map((project, index) => {
+          const fadeDirection = project.align === "left" ? "right" : "left";
+          return (
+            <motion.div
+              key={index}
+              variants={fadesIn(fadeDirection, 0.3)}
+              initial="hidden"
+              whileInView="show"
+              viewport={{ once: false, amount: 0 }} // Animate on every view, trigger at start
+            >
+              <SingleProject project={project} />
+            </motion.div>
+          );
+        })}
       </div>
     </div>
   )

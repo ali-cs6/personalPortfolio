@@ -1,4 +1,4 @@
-import React from 'react';
+import React from "react";
 
 function SingleBottomExperince({ experience }) {
   const { job, company, date, responsibilities } = experience;
@@ -9,11 +9,13 @@ function SingleBottomExperince({ experience }) {
       <p className="text-lightBrown">{date}</p>
       <ul className="list-disc list-inside mt-2">
         {responsibilities.map((item, index) => (
-          <li key={index} className="text-white">{item}</li>
+          <li key={index} className="text-white">
+            {item}
+          </li>
         ))}
       </ul>
     </div>
-  )
+  );
 }
 
-export default SingleBottomExperince
+export default SingleBottomExperince;

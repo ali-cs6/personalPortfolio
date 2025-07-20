@@ -6,7 +6,9 @@ function ProjectsMain() {
   return (
     <div className='mt-30' id='projects'>
       <ProjectsText />
-      <AllProjects />
+      <div className='relative overflow-x-hidden'>
+         <AllProjects />
+      </div>
     </div>
   )
 }

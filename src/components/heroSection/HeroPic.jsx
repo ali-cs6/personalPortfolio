@@ -9,7 +9,7 @@ function HeroPic() {
       variants={fadesIn("left", 0.4)}
       initial="hidden"
       whileInView="show"
-      viewport={{ once: false, amount: 0 }}
+      viewport={{ once: false, amount: 0 }} // Animate on every view, trigger at start
       className="h-full flex items-center justify-center"
     >
       <img src="../../images/pfp.png" alt="" className="max-h-[500px] w-auto" />
