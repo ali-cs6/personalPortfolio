@@ -22,3 +22,10 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Local source artwork, private documents and unsigned drafts
+/originals/
+/documents/
+.env
+.env.*
+!.env.example
