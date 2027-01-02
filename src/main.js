@@ -31,8 +31,6 @@ form.addEventListener('submit', async event => {
 })
 button.disabled = false
 
-document.querySelector('#resume').addEventListener('click', () => window.print())
-document.querySelector('#resume').hidden = false
 
 // Native links still open the image when scripting or dialog support is unavailable.
 const viewer = document.querySelector('#viewer')
